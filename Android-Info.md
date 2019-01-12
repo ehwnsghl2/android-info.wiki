@@ -19,7 +19,7 @@
 
 * Animation
 
-  1.Transitions
+  1. Transitions
     - https://github.com/lgvalle/Material-Animations
   2. Easing
     - https://github.com/daimajia/AnimationEasingFunctions
