@@ -9,6 +9,7 @@
     - https://github.com/wasabeef/awesome-android-ui
 
 * UI Library 
+
   1. AutoScroll
     - https://github.com/alibaba/UltraViewPager
   2. Navigation Drawer
@@ -17,6 +18,7 @@
     - https://github.com/stepstone-tech/android-material-stepper#stepperlayout-attributes
 
 * Animation
+
   1.Transitions
     - https://github.com/lgvalle/Material-Animations
   2. Easing
