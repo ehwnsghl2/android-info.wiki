@@ -11,16 +11,16 @@
 * UI Library 
 
   1. AutoScroll
-    - https://github.com/alibaba/UltraViewPager
+     - https://github.com/alibaba/UltraViewPager
   2. Navigation Drawer
-    - https://github.com/yarolegovich/SlidingRootNav
+     - https://github.com/yarolegovich/SlidingRootNav
   3. StepperLayout
-    - https://github.com/stepstone-tech/android-material-stepper#stepperlayout-attributes
+     - https://github.com/stepstone-tech/android-material-stepper#stepperlayout-attributes
 
 * Animation
 
   1. Transitions
-    - https://github.com/lgvalle/Material-Animations
+     - https://github.com/lgvalle/Material-Animations
   2. Easing
-    - https://github.com/daimajia/AnimationEasingFunctions
-    - https://github.com/MasayukiSuda/EasingInterpolator
+     - https://github.com/daimajia/AnimationEasingFunctions
+     - https://github.com/MasayukiSuda/EasingInterpolator
